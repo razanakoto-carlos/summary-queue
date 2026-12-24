@@ -1,0 +1,17 @@
+ai-summary-queue.md
+
+node_modules/
+.env
+.env.*
+!.env.example
+
+dist/
+coverage/
+*.log
+*.tsbuildinfo
+
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

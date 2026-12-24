@@ -1,0 +1,7 @@
+packages:             # les projet contenues dans le projet
+  - server
+  - web
+allowBuilds:          
+  esbuild: true
+  msgpackr-extract: true
+  protobufjs: false
