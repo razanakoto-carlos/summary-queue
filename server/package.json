@@ -5,9 +5,9 @@
   "type": "module",
   "main": "index.js",
   "scripts": {
-    "api": "tsx src/api.ts",
-    "worker": "tsx src/worker.ts",
-    "try": "tsx src/try.ts",
+    "api": "tsx --env-file-if-exists=.env src/api.ts",
+    "worker": "tsx --env-file-if-exists=.env src/worker.ts",
+    "try": "tsx --env-file-if-exists=.env src/try.ts",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
