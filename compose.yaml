@@ -1,0 +1,25 @@
+services:
+  redis:
+    image: redis:8-alpine
+  api:
+    build: .
+    command: pnpm --filter server api
+    env_file: server/.env
+    environment:
+      REDIS_HOST: redis
+    ports: ["3000:3000"]
+    depends_on: [redis]
+  worker:
+    build: .
+    command: pnpm --filter server worker
+    env_file: server/.env
+    environment:
+      REDIS_HOST: redis
+    depends_on: [redis]
+  web:
+    build: .
+    command: pnpm --filter web dev
+    environment:
+      API_URL: http://api:3000
+    ports: ["5173:5173"]
+    depends_on: [api]
