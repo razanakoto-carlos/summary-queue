@@ -1,0 +1,60 @@
+* { box-sizing: border-box; }              /* la largeur inclut marges intérieures et bordures */
+
+body {
+  margin: 0;                               /* retire l'espace par défaut */
+  min-height: 100vh;                       /* au moins la hauteur de l'écran */
+  display: grid;                           /* active une grille */
+  place-items: center;                     /* centre la carte */
+  padding: 16px;                           /* air autour, utile sur mobile */
+  background: #f3f4f6;                     /* gris clair */
+  color: #111827;                          /* texte presque noir */
+  font-family: system-ui, sans-serif;      /* police de l'appareil */
+}
+
+#root { width: 100%; max-width: 640px; }   /* #root = la boîte qui contient React */
+
+.card {
+  display: flex;                           /* aligne les éléments... */
+  flex-direction: column;                  /* ...en colonne */
+  gap: 12px;                               /* espace régulier */
+  padding: 32px;
+  background: white;
+  border-radius: 16px;                     /* coins arrondis */
+  box-shadow: 0 10px 30px rgb(0 0 0 / 8%); /* ombre légère */
+}
+
+h1 { margin: 0 0 8px; font-size: 1.75rem; }
+label { font-weight: 600; }                /* semi-gras */
+
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font: inherit;                           /* même police que la page */
+  resize: vertical;                        /* redimensionnable en hauteur seulement */
+}
+
+button {
+  padding: 12px;
+  border: 0;
+  border-radius: 10px;
+  background: #4f46e5;                     /* indigo */
+  color: white;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;                         /* la main au survol */
+}
+button:hover { background: #4338ca; }      /* plus foncé au survol */
+
+textarea:focus-visible,
+button:focus-visible { outline: 3px solid #a5b4fc; }  /* repère pour le clavier */
+
+.status {
+  margin: 0;
+  padding: 12px;
+  background: #eef2ff;
+  border-radius: 10px;
+  white-space: pre-wrap;                   /* garde les retours à la ligne */
+  line-height: 1.6;
+}
