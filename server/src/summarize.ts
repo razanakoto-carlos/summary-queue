@@ -1,4 +1,5 @@
 import { GoogleGenAI } from "@google/genai";
+import './env.ts';   // doit passer avant les autres imports
 
 export async function summarize(text: string): Promise<string> {
   if (process.env.FAKE_IA === "true") {

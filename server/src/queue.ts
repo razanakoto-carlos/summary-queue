@@ -1,3 +1,4 @@
+import './env.ts';   // doit passer avant les autres imports
 import { Queue } from "bullmq";
 
 export const connection = {
